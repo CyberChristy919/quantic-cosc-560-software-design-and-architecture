@@ -1,0 +1,3 @@
+attack = "squeeze" 
+for letter in attack: 
+  print(letter)
